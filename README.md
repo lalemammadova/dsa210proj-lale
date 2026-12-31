@@ -38,8 +38,36 @@ Average daily usage increased by 59.22% during the November 2026 exam period com
 
 A one-tailed Welch's t-test resulted in a p-value of 0.0523. The difference was not statistically significant at the 5% significance level.
 
-## Next Steps
+## Exploratory Data Analysis
 
-- Analyze conversation categories.
-- Summarize the findings and limitations.
-- Review and finalize the project.
+- Analyzed ChatGPT usage patterns over time.
+- Compared usage during exam and non-exam periods.
+- Classified conversations into different topic categories using keywords.
+- Compared the average number of user messages across categories.
+- Created visualizations and interpreted the results.
+
+## Machine Learning
+
+- Built two linear regression models to predict daily message counts.
+- Used exam periods, weekends, and previous day's message count as features.
+- Compared both models with a baseline model using MAE, RMSE, and R-squared.
+
+## Preliminary Findings
+
+- Daily message counts tend to be higher during the exam period.
+- Academic is the largest identified topic category.
+- Academic conversations have the highest average user message count.
+- Adding the previous day's message count slightly improved the regression model, but the baseline still performed better.
+
+## Conclusion
+
+This project helped me understand my personal ChatGPT usage habits. Academic conversations had the highest average message count, and daily usage was generally higher during exam periods.
+
+Although the machine learning models did not perform well, the results helped me understand the limitations of predicting daily ChatGPT usage.
+
+## Limitations
+
+- The dataset represents only my personal usage.
+- Keyword-based classification may lead to incorrect categories.
+- The machine learning dataset was small and had limited features.
+- Raw conversation data is not shared for privacy reasons.
